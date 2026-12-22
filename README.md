@@ -17,11 +17,11 @@ dicionários, laços de repetição e funções.
 - [x] Exercício 03 - Divisão de Cargas (Logística/Transporte)
 - [X] Exercício 04 - Análise de Margem de Lucro (Financeiro)
 - [X] Exercício 05 - Conversão de Tempo de Contrato (Gestão de Projetos)
-- [ ] Exercício 06
-- [ ] Exercício 07
-- [ ] Exercício 08
-- [ ] Exercício 09
-- [ ] Exercício 10
+- [X] Exercício 06 - Relatório de Margem de Lucro (Setor Financeiro)
+- [X] Exercício 07 - Padronização de Dados de CRM (Setor de Vendas)
+- [X] Exercício 08 - Migração de Servidor de E-mail (Setor de TI)
+- [X] Exercício 09 - Extração de Username para Log (Setor de Segurança)
+- [X] Exercício 10 - Personalização de E-mail de Marketing (Setor de Marketing)
 - [ ] Exercício 11
 - [ ] Exercício 12
 - [ ] Exercício 13
