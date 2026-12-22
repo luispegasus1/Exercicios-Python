@@ -10,7 +10,7 @@ Praticar lógica de programação com cenários reais do mercado de trabalho,
 evoluindo de variáveis e operadores até strings, listas, condicionais,
 dicionários, laços de repetição e funções.
 
-## Progresso: 3/43
+## Progresso: 10/43
 
 - [x] Exercício 01 - Cálculo de Bônus de Vendas (RH/Vendas)
 - [x] Exercício 02 - Controle de Estoque de E-commerce (Logística)
