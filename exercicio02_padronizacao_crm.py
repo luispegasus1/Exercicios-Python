@@ -1,4 +1,4 @@
-'''Exercício 2: Padronização de Dados de CRM (Setor de Vendas) Um vendedor cadastrou
+'''Exercício 7: Padronização de Dados de CRM (Setor de Vendas) Um vendedor cadastrou
 um cliente com os dados desorganizados no sistema: nome = " mArCoS aNtOnIo
 rOcHa " e email = " MARCOS.ROCHA@GMAIL.COM ". Para evitar duplicidade e erros
 de envio, você deve:
