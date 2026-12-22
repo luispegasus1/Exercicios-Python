@@ -15,7 +15,7 @@ dicionários, laços de repetição e funções.
 - [x] Exercício 01 - Cálculo de Bônus de Vendas (RH/Vendas)
 - [x] Exercício 02 - Controle de Estoque de E-commerce (Logística)
 - [x] Exercício 03 - Divisão de Cargas (Logística/Transporte)
-- [ ] Exercício 04 - Análise de Metas Combinadas (Setor Comercial)
+- [X] Exercício 04 - Análise de Margem de Lucro (Financeiro)
 - [ ] Exercício 05
 - [ ] Exercício 06
 - [ ] Exercício 07
