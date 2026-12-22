@@ -58,7 +58,3 @@ dicionários, laços de repetição e funções.
 
 ## Tecnologias
 - Python 3
-
-## Como executar
-Cada exercício está em um arquivo `.py` separado.
-Basta abrir o arquivo e executar com Python 3.
