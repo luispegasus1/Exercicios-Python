@@ -18,4 +18,4 @@ meta_atingida = margem_lucro > 0.30
 print(f"Valor do imposto: R${valor_imposto:.2f}.")
 print(f"Lucro líquido: R${lucro_liquido:.2f}.")
 print(f"Margem de lucro: {margem_lucro:.2%}.")
-print(f"A margem de lucro é superior a 30%? {meta_atingida}")
+print(f"A margem de lucro é superior a 30%? {meta_atingida}.")
