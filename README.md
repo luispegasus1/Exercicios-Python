@@ -16,7 +16,7 @@ dicionários, laços de repetição e funções.
 - [x] Exercício 02 - Controle de Estoque de E-commerce (Logística)
 - [x] Exercício 03 - Divisão de Cargas (Logística/Transporte)
 - [X] Exercício 04 - Análise de Margem de Lucro (Financeiro)
-- [ ] Exercício 05 - Conversão de Tempo de Contrato (Gestão de Projetos)
+- [X] Exercício 05 - Conversão de Tempo de Contrato (Gestão de Projetos)
 - [ ] Exercício 06
 - [ ] Exercício 07
 - [ ] Exercício 08
